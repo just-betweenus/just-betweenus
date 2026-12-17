@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>All Treats, No Tricks · Just Between Us</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
+
+    :root {
+      --cream: #f6f0e7;
+      --ivory: #fbf8f3;
+      --wine: #591c2a;
+      --brown: #332822;
+      --brown-light: #75665d;
+      --gold: #b4965a;
+      --line: #d9cec0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .top-bar {
+      background: var(--wine);
+      color: var(--cream);
+      text-align: center;
+      padding: 9px;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 30px 35px;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .location {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      color: var(--brown-light);
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 9vw, 100px);
+      font-weight: 500;
+      letter-spacing: -3px;
+      line-height: .85;
+      color: var(--wine);
+    }
+
+    .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      margin-top: 22px;
+      color: var(--brown-light);
+    }
+
+    nav {
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 34px;
+      padding: 17px 20px;
+    }
+
+    nav a {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--wine);
+    }
+
+    .story-header {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 80px 30px 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .story-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--wine);
+      font-size: clamp(52px, 8vw, 90px);
+      font-weight: 500;
+      line-height: .95;
+      letter-spacing: -2px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--brown-light);
+      max-width: 650px;
+      margin: 25px auto;
+    }
+
+    .date {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--brown-light);
+    }
+
+    .ornament {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin: 32px auto 0;
+      color: var(--gold);
+      font-size: 12px;
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      width: 65px;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .story {
+      max-width: 850px;
+      margin: 0 auto 65px;
+      padding: 0 30px;
+    }
+
+    .story-content {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      padding: 60px 70px;
+    }
+
+    .story-content p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 23px;
+      font-weight: 400;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+
+    .story-content p:first-child::first-letter {
+      float: left;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 76px;
+      line-height: .8;
+      color: var(--wine);
+      padding: 8px 9px 0 0;
+    }
+
+    .story-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .pull-quote {
+      text-align: center;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin: 40px 0;
+      padding: 30px 15px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-style: italic;
+      line-height: 1.2;
+      color: var(--wine);
+    }
+
+    .closing {
+      color: var(--wine);
+      font-style: italic;
+    }
+
+    .story-end {
+      text-align: center;
+      color: var(--gold);
+      font-size: 15px;
+      margin-top: 40px;
+    }
+
+    .back {
+      text-align: center;
+      padding: 0 30px 85px;
+    }
+
+    .back a {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--wine);
+      border-bottom: 1px solid var(--wine);
+      padding-bottom: 7px;
+      transition: opacity .2s ease;
+    }
+
+    .back a:hover {
+      opacity: .6;
+    }
+
+    footer {
+      background: var(--brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    footer h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      font-weight: 500;
+      color: #eadbc8;
+    }
+
+    footer p {
+      margin-top: 14px;
+      font-size: 8px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #bdaea1;
+    }
+
+    @media (max-width: 750px) {
+
+      nav {
+        gap: 17px;
+      }
+
+      .story-header {
+        padding: 60px 25px 35px;
+      }
+
+      .subtitle {
+        font-size: 21px;
+      }
+
+      .story {
+        padding: 0 18px;
+      }
+
+      .story-content {
+        padding: 35px 25px;
+      }
+
+      .story-content p {
+        font-size: 21px;
+        line-height: 1.55;
+      }
+
+      .pull-quote {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-bar">
+    Private Record · New York · Est. 2026
+  </div>
+
+  <header>
+
+    <div class="location">
+      Manhattan · The Social Diary
+    </div>
+
+    <div class="logo">
+      Just Between Us
+    </div>
+
+    <div class="tagline">
+      You didn't hear it from me.
+    </div>
+
+  </header>
+
+  <nav>
+
+    <a href="../index.html">
+      Home
+    </a>
+
+    <a href="../encounters.html">
+      The Encounters
+    </a>
+
+    <a href="../after-hours.html" class="active">
+      After Hours
+    </a>
+
+    <a href="../debrief.html">
+      The Debrief
+    </a>
+
+    <a href="../new-york.html">
+      New York
+    </a>
+
+    <a href="../receipts.html">
+      The Receipts
+    </a>
+
+    <a href="../archive.html">
+      The Archive
+    </a>
+
+  </nav>
+
+  <section class="story-header">
+
+    <div class="eyebrow">
+      After Hours · The Halloween Edition
+    </div>
+
+    <h1>
+      All Treats, No Tricks
+    </h1>
+
+    <div class="subtitle">
+      16 friends, the British royal family,
+      $500 in cash and a surprisingly reasonable bedtime.
+    </div>
+
+    <div class="date">
+      October 31, 2026 · Manhattan
+    </div>
+
+    <div class="ornament">
+      &#10022;
+    </div>
+
+  </section>
+
+  <main class="story">
+
+    <article class="story-content">
+
+      <p>
+        HAPPY HALLOWEEN!
+      </p>
+
+      <p>
+        Halloween fell on a Saturday this year,
+        so lucky us. Dressed as a ballerina,
+        I started my day with a Halloween
+        bottomless brunch at Ainslie Bowery.
+        This was the perfect way to set the
+        tone for the day. For me, at least.
+        No one else was really drinking, but
+        I personally took down an entire pitcher
+        of boozy iced tea, so I was set.
+      </p>
+
+      <p>
+        After brunch, we met up with a bunch of
+        friends for a bar crawl around the East
+        Village. There were about 16 of us,
+        give or take a few stragglers, and it
+        was a mix of my city friends and my
+        home friends, which made it even more fun.
+      </p>
+
+      <p>
+        We hit Grey Lady, Virgo and honestly,
+        who knows where else. We somehow ended
+        up front row for a Brianna Chickenfry
+        sighting at Grey Lady. A bunch of people
+        got pictures, but I was a little too
+        cringed out to participate. Also, that
+        girl is approximately the size of a
+        speck of dust.
+      </p>
+
+      <p>
+        Virgo was an absolute trip because it's
+        underground and felt like the middle
+        of the night, despite us very much still
+        day drinking. We were all just bopping
+        around the East Village, trying to
+        figure out where to go next.
+      </p>
+
+      <p>
+        Now, arguably the most iconic costumes
+        of the group were our very own British
+        royal family, complete with a king,
+        a queen and British guards.
+      </p>
+
+      <p>
+        At some point, a dispensary literally
+        recruited us off the street to participate
+        in their Halloween costume contest.
+        And wouldn't you know it, the royal
+        family walked away with $500 IN CASH.
+      </p>
+
+      <p>
+        Like, what???
+      </p>
+
+      <div class="pull-quote">
+        Naturally, we went straight to Mary's
+        and spent the money on shots.
+        God save the Queen.
+      </div>
+
+      <p>
+        As the day went on, our group started
+        to dwindle, and we somehow decided we
+        were going to the Halloween parade.
+        Mistake. It was PACKED, and I'm not
+        even sure anyone actually wanted to
+        go in the first place.
+      </p>
+
+      <p>
+        We collectively decided that burritos
+        sounded significantly more appealing
+        and called it a night.
+      </p>
+
+      <p>
+        One yummy burrito later, I was safe
+        and sound in my own bed at a beautiful,
+        respectable 11 PM. After drinking all
+        day, might I add.
+      </p>
+
+      <p>
+        It was genuinely such a fun day.
+        No drama, no fights, just all of my
+        friends together, wandering around
+        Manhattan in ridiculous costumes.
+        And being able to go right home
+        afterward instead of making some
+        miserable journey back from the city?
+        Love that for me.
+      </p>
+
+      <p>
+        Definitely a Halloween to remember,
+        although I think a house party might
+        be the move next year.
+      </p>
+
+      <p class="closing">
+        Maybe the real treat was being home by eleven.
+      </p>
+
+      <div class="story-end">
+        &#10022;
+      </div>
+
+    </article>
+
+  </main>
+
+  <div class="back">
+
+    <a href="../after-hours.html">
+      &larr; Back to After Hours
+    </a>
+
+  </div>
+
+  <footer>
+
+    <h2>
+      Just Between Us.
+    </h2>
+
+    <p>
+      New York · Dating · Life · Other Developments
+    </p>
+
+  </footer>
+
+</body>
+</html>
