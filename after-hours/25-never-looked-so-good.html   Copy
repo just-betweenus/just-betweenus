@@ -1,0 +1,553 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>25 Never Looked So Good · Just Between Us</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
+
+    :root {
+      --cream: #f6f0e7;
+      --ivory: #fbf8f3;
+      --wine: #591c2a;
+      --brown: #332822;
+      --brown-light: #75665d;
+      --gold: #b4965a;
+      --line: #d9cec0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .top-bar {
+      background: var(--wine);
+      color: var(--cream);
+      text-align: center;
+      padding: 9px;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 30px 35px;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .location {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      color: var(--brown-light);
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 9vw, 100px);
+      font-weight: 500;
+      letter-spacing: -3px;
+      line-height: .85;
+      color: var(--wine);
+    }
+
+    .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      margin-top: 22px;
+      color: var(--brown-light);
+    }
+
+    nav {
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 34px;
+      padding: 17px 20px;
+    }
+
+    nav a {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--wine);
+    }
+
+    .story-header {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 80px 30px 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .story-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--wine);
+      font-size: clamp(52px, 8vw, 90px);
+      font-weight: 500;
+      line-height: .95;
+      letter-spacing: -2px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--brown-light);
+      max-width: 650px;
+      margin: 25px auto;
+    }
+
+    .date {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--brown-light);
+    }
+
+    .ornament {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin: 32px auto 0;
+      color: var(--gold);
+      font-size: 12px;
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      width: 65px;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .story {
+      max-width: 850px;
+      margin: 0 auto 65px;
+      padding: 0 30px;
+    }
+
+    .story-content {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      padding: 60px 70px;
+    }
+
+    .story-content p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 23px;
+      font-weight: 400;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+
+    .story-content p:first-child::first-letter {
+      float: left;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 76px;
+      line-height: .8;
+      color: var(--wine);
+      padding: 8px 9px 0 0;
+    }
+
+    .story-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .pull-quote {
+      text-align: center;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin: 40px 0;
+      padding: 30px 15px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-style: italic;
+      line-height: 1.2;
+      color: var(--wine);
+    }
+
+    .closing {
+      color: var(--wine);
+      font-style: italic;
+    }
+
+    .story-end {
+      text-align: center;
+      color: var(--gold);
+      font-size: 15px;
+      margin-top: 40px;
+    }
+
+    .back {
+      text-align: center;
+      padding: 0 30px 85px;
+    }
+
+    .back a {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--wine);
+      border-bottom: 1px solid var(--wine);
+      padding-bottom: 7px;
+      transition: opacity .2s ease;
+    }
+
+    .back a:hover {
+      opacity: .6;
+    }
+
+    footer {
+      background: var(--brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    footer h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      font-weight: 500;
+      color: #eadbc8;
+    }
+
+    footer p {
+      margin-top: 14px;
+      font-size: 8px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #bdaea1;
+    }
+
+    @media (max-width: 750px) {
+
+      nav {
+        gap: 17px;
+      }
+
+      .story-header {
+        padding: 60px 25px 35px;
+      }
+
+      .subtitle {
+        font-size: 21px;
+      }
+
+      .story {
+        padding: 0 18px;
+      }
+
+      .story-content {
+        padding: 35px 25px;
+      }
+
+      .story-content p {
+        font-size: 21px;
+        line-height: 1.55;
+      }
+
+      .pull-quote {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-bar">
+    Private Record · New York · Est. 2026
+  </div>
+
+  <header>
+
+    <div class="location">
+      Manhattan · The Social Diary
+    </div>
+
+    <div class="logo">
+      Just Between Us
+    </div>
+
+    <div class="tagline">
+      You didn't hear it from me.
+    </div>
+
+  </header>
+
+  <nav>
+
+    <a href="../index.html">
+      Home
+    </a>
+
+    <a href="../encounters.html">
+      The Encounters
+    </a>
+
+    <a href="../after-hours.html" class="active">
+      After Hours
+    </a>
+
+    <a href="../debrief.html">
+      The Debrief
+    </a>
+
+    <a href="../new-york.html">
+      New York
+    </a>
+
+    <a href="../receipts.html">
+      The Receipts
+    </a>
+
+    <a href="../archive.html">
+      The Archive
+    </a>
+
+  </nav>
+
+  <section class="story-header">
+
+    <div class="eyebrow">
+      After Hours · The Birthday Edition
+    </div>
+
+    <h1>
+      25 Never Looked So Good
+    </h1>
+
+    <div class="subtitle">
+      25 friends, questionable Ubers and a
+      quarter-century worth celebrating.
+    </div>
+
+    <div class="date">
+      December 5, 2026 · Manhattan
+    </div>
+
+    <div class="ornament">
+      &#10022;
+    </div>
+
+  </section>
+
+  <main class="story">
+
+    <article class="story-content">
+
+      <p>
+        My first birthday as a New York City resident!
+      </p>
+
+      <p>
+        Although my actual birthday is December 7th,
+        we celebrated on Saturday the 5th. We started
+        the day exploring the city with a few of my
+        friends, but I'll spare you those details
+        and get straight to the important stuff.
+      </p>
+
+      <p>
+        I had all my besties come over to get ready
+        at my apartment, we popped some champagne,
+        and off to the party we went.
+      </p>
+
+      <p>
+        I decided to have my birthday at Electric
+        Shuffle, a big shuffleboard place with an
+        open bar and a bunch of food for everyone.
+        And when I tell you the open bar was INSANE.
+        The Mambo No. 5 quickly became the unofficial
+        drink of my birthday.
+      </p>
+
+      <div class="pull-quote">
+        25 of my closest friends at my 25th birthday.
+        How fitting.
+      </div>
+
+      <p>
+        One of my friends gifted me personalized
+        matchboxes that said "25 Never Looked So
+        Good — Kristen's Birthday," which we gave
+        out as party favors. Literally the cutest
+        thing ever.
+      </p>
+
+      <p>
+        Everyone was just having fun, getting drunk
+        and getting a little too competitive over
+        shuffleboard. I came in second place, as
+        I should. There was no birthday cake, but
+        there was a birthday shot. And many, many
+        more shots to follow.
+      </p>
+
+      <p>
+        It was a mix of city friends, home friends,
+        old friends and new friends, and seeing
+        everyone together made me so happy.
+      </p>
+
+      <p>
+        As for the birthday outfit, I wore a burgundy
+        top, but the overall theme of the night was
+        really just drunk fun. It also happened to be
+        about 60 degrees that day. In DECEMBER.
+        Unfortunately, this ruined my plans to wear
+        a fur. First-world problems, I know.
+      </p>
+
+      <p>
+        The one thing I told my friends I really
+        wanted for my birthday was candid, fun
+        pictures. And boy, did they deliver.
+        My digital camera was FULL of pictures
+        the next morning of everyone genuinely
+        having the best time.
+      </p>
+
+      <p>
+        After Electric Shuffle, we piled into Ubers
+        and made the trek to Ace Bar. Unfortunately
+        for some of my friends, their Uber had what
+        appeared to be cum dripping down the side
+        of it, earning it the very appropriate
+        name of the cum cab.
+      </p>
+
+      <p>
+        Not my Uber, thank GOD. Happy birthday to me.
+      </p>
+
+      <p>
+        Ace Bar was so much fun but absolutely
+        packed, so we eventually made our way
+        to Ding-a-Ling.
+      </p>
+
+      <p>
+        Now THIS was the move. The music was so
+        good, we found ourselves a little nook
+        and completely took it over. I could've
+        spent the entire night dancing with
+        my friends.
+      </p>
+
+      <p>
+        Of course, it wouldn't be a night out
+        with 25 people without a little bit of
+        drama. Two girls got into a fight, which
+        resulted in one of them running away
+        and walking all the way from the Lower
+        East Side to Penn Station.
+      </p>
+
+      <p>
+        Quite the commitment to a dramatic exit,
+        if you ask me.
+      </p>
+
+      <p>
+        Eventually, the night ended with me and
+        two of my remaining stragglers back at
+        my apartment for frozen pizza and a
+        slumber party. A very glamorous end
+        to my 25th birthday.
+      </p>
+
+      <p>
+        I was a little nervous about turning 25.
+        Something about being a quarter of a
+        century old felt slightly unsettling.
+        But looking around at everyone who came
+        to celebrate me, and thinking about where
+        I am in my life today, made me really happy.
+      </p>
+
+      <p>
+        I'm living in New York City, surrounded
+        by people I love, and making the kind
+        of memories I know I'll look back on
+        for years.
+      </p>
+
+      <p class="closing">
+        Maybe 25 isn't so scary after all.
+      </p>
+
+      <div class="story-end">
+        &#10022;
+      </div>
+
+    </article>
+
+  </main>
+
+  <div class="back">
+
+    <a href="../after-hours.html">
+      &larr; Back to After Hours
+    </a>
+
+  </div>
+
+  <footer>
+
+    <h2>
+      Just Between Us.
+    </h2>
+
+    <p>
+      New York · Dating · Life · Other Developments
+    </p>
+
+  </footer>
+
+</body>
+</html>
