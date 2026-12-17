@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm 25. Now What? | Just Between Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f6f0e7;
+  --ivory: #fbf8f3;
+  --wine: #591c2a;
+  --brown: #332822;
+  --muted: #75665d;
+  --gold: #b4965a;
+  --border: #d9cec0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.top-bar {
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  padding: 11px 15px;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+header {
+  text-align: center;
+  padding: 35px 20px 25px;
+  background: var(--ivory);
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 58px;
+  font-weight: 600;
+  color: var(--wine);
+  line-height: 1;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--ivory);
+}
+
+nav a {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--wine);
+}
+
+nav a.active {
+  border-bottom: 1px solid var(--wine);
+}
+
+main {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 30px 70px;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--wine);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+}
+
+.story-header {
+  text-align: center;
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 35px;
+}
+
+.story-number {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--wine);
+  margin: 0 0 20px;
+}
+
+.story-category {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.story-content {
+  max-width: 690px;
+  margin: 0 auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+.story-content p {
+  margin: 0 0 24px;
+}
+
+.pull-quote {
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  padding: 25px 15px;
+  margin: 35px 0;
+  text-align: center;
+  font-size: 32px;
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--wine);
+}
+
+.ornament {
+  text-align: center;
+  color: var(--gold);
+  font-size: 20px;
+  margin: 35px 0;
+}
+
+.signature {
+  color: var(--wine);
+  font-style: italic;
+  font-size: 25px;
+  margin-top: 35px;
+}
+
+.bottom-link {
+  text-align: center;
+  margin-top: 45px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.bottom-link a {
+  color: var(--wine);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+footer {
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 44px;
+  }
+
+  nav {
+    gap: 14px;
+    padding: 15px;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  main {
+    padding: 35px 22px 50px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .story-content {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+
+  .pull-quote {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+  Private Record · New York · Est. 2026
+</div>
+
+<header>
+  <a href="../index.html" class="logo">Just Between Us</a>
+  <div class="tagline">You didnt hear it from me.</div>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="../encounters.html">The Encounters</a>
+  <a href="../after-hours.html">After Hours</a>
+  <a href="../debrief.html" class="active">The Debrief</a>
+  <a href="../new-york.html">New York</a>
+  <a href="../receipts.html">The Receipts</a>
+  <a href="../archive.html">The Archive</a>
+</nav>
+
+<main>
+
+<a href="../debrief.html" class="back-link">
+  &larr; Back to The Debrief
+</a>
+
+<div class="story-header">
+  <div class="story-number">The Debrief · 005</div>
+
+  <h1>I'm 25. Now What?</h1>
+
+  <div class="story-category">
+    Growing Up · Friendship · Self-Reflection
+  </div>
+</div>
+
+<article class="story-content">
+
+<p>Well, apparently I'm 25.</p>
+
+<p>I was expecting that sentence to carry a little more weight than it does.</p>
+
+<p>I thought something about turning 25 would feel significantly different. Maybe I'd wake up feeling wiser, more sophisticated or suddenly develop an interest in my retirement plan.</p>
+
+<p>Unfortunately, I'm still me.</p>
+
+<p>Although, I do think people take you a little more seriously when you say you're 25. There's something decidedly more adult about it. You're no longer in your early twenties, and you can't exactly blame everything on being 21 and stupid.</p>
+
+<p>A girl I recently met asked me if I felt old.</p>
+
+<p>I told her it depended on the situation. Sometimes I feel old, and sometimes I feel really young.</p>
+
+<p>And somehow, that's the most accurate way I can describe being 25.</p>
+
+<p>I have an apartment in New York City, a good job, a recent promotion, incredible friends, an amazing family and a social life that keeps my calendar quite occupied. I go on dates, I have stories to tell, and I have a life that I'm genuinely excited to wake up to.</p>
+
+<p>When I really think about it, I'm pretty much where I pictured myself being at this age.</p>
+
+<p>Which feels like something worth acknowledging.</p>
+
+<p>I think we're so accustomed to asking ourselves what's next that we rarely give ourselves credit for getting somewhere we once wanted to be.</p>
+
+<div class="pull-quote">
+  At some point, the life I'm living now was the life I was looking forward to.
+</div>
+
+<p>And perhaps my favorite part of this particular age is getting to grow up alongside my friends.</p>
+
+<p>We're going to housewarmings. We're watching each other move into apartments, establish careers and meet the men who might eventually become our husbands.</p>
+
+<p>(Well, their husbands. Mine is apparently taking the scenic route.)</p>
+
+<p>There's something really special about watching the girls you've grown up with become women and getting to know every new version of them along the way.</p>
+
+<p>We're all growing at slightly different speeds, but never so far apart that we can't understand where the other is.</p>
+
+<p>Of course, I sometimes think about the fact that a good portion of my friends have boyfriends and I don't. Some of them have probably already met the person they'll spend the rest of their lives with.</p>
+
+<p>That's a pretty crazy thing to think about.</p>
+
+<p>But would I trade the experiences I've had over the last few years to have met my husband already?</p>
+
+<p>I don't think I would.</p>
+
+<p>There are experiences I've had because I've been single that some of my friends haven't had because they've been in relationships. And there are experiences they've had that I haven't.</p>
+
+<p>Neither of us is necessarily missing out. We're just collecting different stories.</p>
+
+<p>And I happen to really like mine.</p>
+
+<p>Even my definition of a good night has changed. I'm much more of a dinner and drinks girl than I am a bars and clubs girl these days.</p>
+
+<p>Give me a cute outfit, a dinner reservation, a dirty martini and a few hours of uninterrupted gossip with my girlfriends.</p>
+
+<p>Although, every once in a while, I get the itch to go dancing and suddenly remember that I'm only 25, not someone's retired aunt.</p>
+
+<p>I don't think growing up means you have to grow out of everything you used to enjoy. I just think you become a little more selective about how you spend your time.</p>
+
+<p>And while I occasionally miss having absolutely no responsibilities, I've realized that I wouldn't trade the freedom my responsibilities have given me.</p>
+
+<p>Yes, I have bills to pay. I have a job to show up to. I have an apartment to take care of and an entire life to manage.</p>
+
+<p>But it's my apartment. My money. My time. My life.</p>
+
+<p>There's something incredibly rewarding about being responsible for yourself when you've built a life you actually enjoy being responsible for.</p>
+
+<p>I've always been a fairly secure person. I don't think turning 25 suddenly made me confident or taught me how to love myself.</p>
+
+<p>I think I just finally have more of the means to take care of the person I've always been.</p>
+
+<p>To invest in myself, make decisions for myself and create a life that feels distinctly mine.</p>
+
+<p>Am I a little afraid of getting older? Of course.</p>
+
+<p>Thirty sounds suspiciously close for a number that once felt like a lifetime away.</p>
+
+<p>But I also think I can do it.</p>
+
+<p>Every age has brought something new into my life that I didn't necessarily know I was missing. And if the last few years are any indication, I have plenty of reasons to be excited about the next few.</p>
+
+<p>I don't need to have everything figured out right now. I don't need to know who I'm marrying, where I'll be living in five years or what every chapter of my life is going to look like.</p>
+
+<p>I'm quite enjoying reading this one.</p>
+
+<div class="ornament">&#10022;</div>
+
+<p>So, I'm 25. Now what?</p>
+
+<p>More housewarmings. More promotions. More dinner reservations. More questionable dates. More celebrations for the people I love. More versions of myself to get to know.</p>
+
+<p>And hopefully, a few more nights of dancing before I start complaining about my bones.</p>
+
+<p>For once, I don't feel particularly inclined to rush toward the next milestone.</p>
+
+<p>I spent so much of my life looking forward to becoming the woman I am now.</p>
+
+<p>I think I'd like to spend a little time being her.</p>
+
+<p class="signature"><em>But that's just between us.</em></p>
+
+</article>
+
+<div class="bottom-link">
+  <a href="../debrief.html">
+    &larr; Return to The Debrief
+  </a>
+</div>
+
+</main>
+
+<footer>
+  Just Between Us · New York · Est. 2026
+</footer>
+
+</body>
+</html>
