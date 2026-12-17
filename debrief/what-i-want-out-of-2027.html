@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Do I Actually Want Out of 2027? | Just Between Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f6f0e7;
+  --ivory: #fbf8f3;
+  --wine: #591c2a;
+  --brown: #332822;
+  --muted: #75665d;
+  --gold: #b4965a;
+  --border: #d9cec0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.top-bar {
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  padding: 11px 15px;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+header {
+  text-align: center;
+  padding: 35px 20px 25px;
+  background: var(--ivory);
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 58px;
+  font-weight: 600;
+  color: var(--wine);
+  line-height: 1;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--ivory);
+}
+
+nav a {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--wine);
+}
+
+nav a.active {
+  border-bottom: 1px solid var(--wine);
+}
+
+main {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 30px 70px;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--wine);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+}
+
+.story-header {
+  text-align: center;
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 35px;
+}
+
+.story-number {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.edition {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--wine);
+  margin: 0 0 20px;
+}
+
+.story-category {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.story-content {
+  max-width: 690px;
+  margin: 0 auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+.story-content p {
+  margin: 0 0 24px;
+}
+
+.intro {
+  margin-bottom: 45px;
+}
+
+.section-heading {
+  background: var(--wine);
+  color: var(--ivory);
+  padding: 32px 20px;
+  text-align: center;
+  margin: 45px 0 10px;
+}
+
+.section-label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #ddc79a;
+  margin-bottom: 8px;
+}
+
+.section-heading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 37px;
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.list-entry {
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr);
+  gap: 20px;
+  padding: 27px 5px;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.entry-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.entry-content h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 29px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--wine);
+  margin: 0 0 10px;
+}
+
+.entry-content p {
+  font-size: 22px;
+  line-height: 1.55;
+  margin: 0 0 12px;
+}
+
+.entry-content p:last-child {
+  margin-bottom: 0;
+}
+
+.ornament {
+  text-align: center;
+  color: var(--gold);
+  font-size: 24px;
+  margin: 40px 0;
+}
+
+.closing {
+  padding-top: 5px;
+}
+
+.signature {
+  color: var(--wine);
+  font-style: italic;
+  font-size: 25px;
+  margin-top: 35px;
+}
+
+.bottom-link {
+  text-align: center;
+  margin-top: 45px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.bottom-link a {
+  color: var(--wine);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+footer {
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 44px;
+  }
+
+  nav {
+    gap: 14px;
+    padding: 15px;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  main {
+    padding: 35px 22px 50px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .story-content {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+
+  .section-heading {
+    padding: 25px 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .list-entry {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .entry-number {
+    font-size: 39px;
+  }
+
+  .entry-content h3 {
+    font-size: 25px;
+  }
+
+  .entry-content p {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+  Private Record · New York · Est. 2026
+</div>
+
+<header>
+  <a href="../index.html" class="logo">Just Between Us</a>
+  <div class="tagline">You didnt hear it from me.</div>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="../encounters.html">The Encounters</a>
+  <a href="../after-hours.html">After Hours</a>
+  <a href="../debrief.html" class="active">The Debrief</a>
+  <a href="../new-york.html">New York</a>
+  <a href="../receipts.html">The Receipts</a>
+  <a href="../archive.html">The Archive</a>
+</nav>
+
+<main>
+
+<a href="../debrief.html" class="back-link">
+  &larr; Back to The Debrief
+</a>
+
+<div class="story-header">
+  <div class="story-number">The Debrief · 006</div>
+
+  <div class="edition">The End-of-Year Edition</div>
+
+  <h1>What Do I Actually Want Out of 2027?</h1>
+
+  <div class="story-category">
+    Lifestyle · Ambition · Ins &amp; Outs
+  </div>
+</div>
+
+<article class="story-content">
+
+<div class="intro">
+
+<p>I'm not particularly interested in the whole "new year, new me" thing. I happen to like the current me quite a bit.</p>
+
+<p>However, there's always room for a few upgrades.</p>
+
+<p>Some of these are personal, some are financial, some are entirely superficial, and some will probably be forgotten by February. But in the spirit of entering 2027 with good intentions, here is my very unofficial list of ins and outs.</p>
+
+</div>
+
+<section>
+
+<div class="section-heading">
+  <div class="section-label">The Outs · 2026</div>
+  <h2>10 Things I'm Leaving in 2026</h2>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">01</div>
+  <div class="entry-content">
+    <h3>Mediocre Men</h3>
+    <p>Being attractive is not a personality trait, and being employed is not an accomplishment worthy of a second date. Let's raise the bar a little, shall we?</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">02</div>
+  <div class="entry-content">
+    <h3>Going Out Just to Go Out</h3>
+    <p>Not every Saturday night needs to end at a bar. If the plans aren't exciting enough to get me off my couch, perhaps that's exactly where I belong.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">03</div>
+  <div class="entry-content">
+    <h3>Spending Money on Things I Don't Love</h3>
+    <p>I'd rather have one thing I'm obsessed with than ten things I bought because they were conveniently on sale. Unfortunately for my bank account, my taste is not getting any cheaper.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">04</div>
+  <div class="entry-content">
+    <h3>Making Plans I Secretly Hope Get Canceled</h3>
+    <p>The relief I feel when someone cancels a plan I didn't want to attend in the first place should probably tell me something.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">05</div>
+  <div class="entry-content">
+    <h3>Entertaining People Out of Obligation</h3>
+    <p>My free time is limited, and I'd rather spend it with people whose company I genuinely enjoy. Not everyone needs a spot on my calendar.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">06</div>
+  <div class="entry-content">
+    <h3>Putting Off Travel Plans</h3>
+    <p>There will always be a reason not to book the flight. I'd rather start finding reasons to book it.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">07</div>
+  <div class="entry-content">
+    <h3>Unnecessary Hangovers</h3>
+    <p>If I'm going to spend an entire Sunday recovering, there better be a phenomenal story attached to it. A mediocre night and a debilitating headache is simply a terrible return on investment.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">08</div>
+  <div class="entry-content">
+    <h3>Feeling Guilty for Doing Nothing</h3>
+    <p>Sometimes the most productive thing I can do is put on pajamas, order food and speak to absolutely no one.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">09</div>
+  <div class="entry-content">
+    <h3>Complaining Just to Hear Myself Talk</h3>
+    <p>I do love a good complaint. Sometimes I think I complain simply because I enjoy the sound of my own voice. Perhaps we can cut back on that a little.</p>
+    <p>(No promises.)</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">10</div>
+  <div class="entry-content">
+    <h3>Waiting for the Right Occasion to Wear Heels</h3>
+    <p>I live in Manhattan. If I can't be unnecessarily overdressed here, where exactly am I supposed to do it?</p>
+  </div>
+</div>
+
+</section>
+
+<div class="ornament">&#10022;</div>
+
+<section>
+
+<div class="section-heading">
+  <div class="section-label">The Ins · 2027</div>
+  <h2>10 Things I'm Bringing Into 2027</h2>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">01</div>
+  <div class="entry-content">
+    <h3>Better-Quality Dates</h3>
+    <p>I'm not necessarily looking for more dates. I'm looking for better ones. Good conversation, good chemistry, a little effort and preferably a reservation.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">02</div>
+  <div class="entry-content">
+    <h3>More Fancy Dinner Reservations</h3>
+    <p>Getting dressed up, ordering a martini and spending three hours at a dinner table with my girlfriends is quickly becoming my preferred form of entertainment.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">03</div>
+  <div class="entry-content">
+    <h3>Intentional Luxury Purchases</h3>
+    <p>I want to buy things I've thought about, saved for and genuinely love. The kind of purchases that make me excited every time I take them out of my closet.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">04</div>
+  <div class="entry-content">
+    <h3>Being a Regular Somewhere in Manhattan</h3>
+    <p>I want a bartender who knows my order, a favorite seat and somewhere I can walk into without having to explain how dirty I want my martini.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">05</div>
+  <div class="entry-content">
+    <h3>More Dinner Parties and Hosting</h3>
+    <p>I have an apartment in New York City. I want to fill it with my favorite people, good food, wine, candles and conversations that last considerably longer than anticipated.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">06</div>
+  <div class="entry-content">
+    <h3>More Stamps in My Passport</h3>
+    <p>I want to see more of the world while I have the freedom to do it. There are too many places I haven't been and too many outfits I haven't worn in Europe.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">07</div>
+  <div class="entry-content">
+    <h3>More Hobbies That Have Nothing to Do With Men or Drinking</h3>
+    <p>As much as I enjoy both subjects, I should probably have a few more answers when someone asks me what I do for fun.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">08</div>
+  <div class="entry-content">
+    <h3>Taking Better Care of Myself</h3>
+    <p>Not because I need to become a different person, but because I quite like the person I am. Better sleep, better routines and actually making time for myself.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">09</div>
+  <div class="entry-content">
+    <h3>More Money and Career Growth</h3>
+    <p>I'm proud of what I've accomplished professionally, but I'm certainly not done. I want to continue growing, earning more and giving myself the means to live the life I want.</p>
+    <p>Being an independent woman is fabulous. Being an independent woman with more disposable income sounds even better.</p>
+  </div>
+</div>
+
+<div class="list-entry">
+  <div class="entry-number">10</div>
+  <div class="entry-content">
+    <h3>More Stories Worth Writing About</h3>
+    <p>More adventures, more spontaneous decisions, more laughter, more experiences with the people I love and, inevitably, a few questionable encounters.</p>
+    <p>After all, I do have a blog to maintain.</p>
+  </div>
+</div>
+
+</section>
+
+<div class="ornament">&#10022;</div>
+
+<div class="closing">
+
+<p>I don't expect 2027 to completely transform my life, nor do I particularly want it to. I just want to make an already pretty wonderful life a little more wonderful.</p>
+
+<p>A little more money, a little more adventure, a little more luxury and a little less nonsense.</p>
+
+<p>Although, for the sake of this blog, perhaps not <em>too</em> much less nonsense.</p>
+
+<p class="signature"><em>But that's just between us.</em></p>
+
+</div>
+
+</article>
+
+<div class="bottom-link">
+  <a href="../debrief.html">
+    &larr; Return to The Debrief
+  </a>
+</div>
+
+</main>
+
+<footer>
+  Just Between Us · New York · Est. 2026
+</footer>
+
+</body>
+</html>
