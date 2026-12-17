@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Chaminade Boy, Part II · Just Between Us</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+    :root {
+      --cream: #f6f0e7;
+      --ivory: #fbf8f3;
+      --wine: #591c2a;
+      --brown: #332822;
+      --brown-light: #75665d;
+      --gold: #b4965a;
+      --line: #d9cec0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* TOP BAR */
+
+    .top-bar {
+      background: var(--wine);
+      color: var(--cream);
+      text-align: center;
+      padding: 9px;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    /* HEADER */
+
+    header {
+      text-align: center;
+      padding: 45px 30px 32px;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .location {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      color: var(--brown-light);
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 9vw, 100px);
+      font-weight: 500;
+      letter-spacing: -3px;
+      line-height: .85;
+      color: var(--wine);
+    }
+
+    .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      margin-top: 20px;
+      color: var(--brown-light);
+    }
+
+    /* NAVIGATION */
+
+    nav {
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 34px;
+      padding: 17px 20px;
+    }
+
+    nav a {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      position: relative;
+      transition: color .2s ease;
+    }
+
+    nav a:hover {
+      color: var(--wine);
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 1px;
+      bottom: -6px;
+      left: 0;
+      background: var(--wine);
+      transition: width .2s ease;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* STORY HEADER */
+
+    .story-header {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 75px 30px 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .story-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(60px, 9vw, 110px);
+      font-weight: 500;
+      line-height: .85;
+      letter-spacing: -4px;
+      color: var(--wine);
+    }
+
+    .subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px;
+      font-style: italic;
+      color: var(--brown-light);
+      margin-top: 25px;
+    }
+
+    .meta {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--brown-light);
+      margin-top: 22px;
+    }
+
+    /* STORY */
+
+    .story {
+      max-width: 750px;
+      margin: 0 auto;
+      padding: 20px 30px 65px;
+    }
+
+    .section {
+      margin-bottom: 45px;
+    }
+
+    .section-label {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 500;
+      color: var(--wine);
+      margin-bottom: 18px;
+    }
+
+    .section p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      line-height: 1.48;
+      margin-bottom: 16px;
+    }
+
+    .highlight {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-style: italic;
+      color: var(--wine);
+      border-left: 1px solid var(--gold);
+      padding: 8px 0 8px 22px;
+      margin: 25px 0;
+      line-height: 1.35;
+    }
+
+    /* VERDICT */
+
+    .verdict {
+      background: var(--wine);
+      color: var(--cream);
+      text-align: center;
+      padding: 65px 30px;
+    }
+
+    .verdict-label {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #d9bda0;
+      margin-bottom: 22px;
+    }
+
+    .rating {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 100px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .rating span {
+      font-size: 40px;
+    }
+
+    .verdict-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      font-style: italic;
+      line-height: 1.3;
+      max-width: 600px;
+      margin: 20px auto 35px;
+    }
+
+    .verdict-details {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 65px;
+      margin-top: 35px;
+    }
+
+    .detail-label {
+      display: block;
+      font-size: 8px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #d9bda0;
+      margin-bottom: 8px;
+    }
+
+    .detail-answer {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+    }
+
+    /* POSTSCRIPT */
+
+    .postscript {
+      background: var(--ivory);
+      padding: 65px 30px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .postscript-inner {
+      max-width: 690px;
+      margin: 0 auto;
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--gold);
+      padding: 40px;
+    }
+
+    .postscript-label {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+
+    .postscript h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--wine);
+      margin-bottom: 12px;
+    }
+
+    .postscript-date {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-style: italic;
+      color: var(--brown-light);
+      margin-bottom: 30px;
+    }
+
+    .postscript p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      line-height: 1.48;
+      margin-bottom: 16px;
+    }
+
+    .postscript p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 55px 20px;
+    }
+
+    footer h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 45px;
+      font-weight: 500;
+      color: #eadbc8;
+    }
+
+    footer p {
+      margin-top: 12px;
+      font-size: 8px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #bdaea1;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 750px) {
+
+      nav {
+        gap: 17px;
+      }
+
+      .story-header {
+        padding-top: 60px;
+      }
+
+      .story-header h1 {
+        letter-spacing: -2px;
+      }
+
+      .section {
+        margin-bottom: 38px;
+      }
+
+      .section h2 {
+        font-size: 32px;
+      }
+
+      .section p {
+        font-size: 18px;
+        line-height: 1.45;
+      }
+
+      .highlight {
+        font-size: 22px;
+      }
+
+      .rating {
+        font-size: 85px;
+      }
+
+      .verdict-details {
+        gap: 35px;
+      }
+
+      .postscript {
+        padding: 45px 25px;
+      }
+
+      .postscript-inner {
+        padding: 28px 22px;
+      }
+
+      .postscript h2 {
+        font-size: 36px;
+      }
+
+      .postscript p {
+        font-size: 18px;
+        line-height: 1.45;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-bar">
+    Private Record · New York · Est. 2026
+  </div>
+
+  <header>
+
+    <div class="location">
+      Manhattan · The Encounters
+    </div>
+
+    <div class="logo">
+      Just Between Us
+    </div>
+
+    <div class="tagline">
+      You didn't hear it from me.
+    </div>
+
+  </header>
+
+  <nav>
+
+    <a href="../index.html">Home</a>
+
+    <a href="../encounters.html">The Encounters</a>
+
+    <a href="../after-hours.html">After Hours</a>
+
+    <a href="../debrief.html">The Debrief</a>
+
+    <a href="../new-york.html">New York</a>
+
+    <a href="../receipts.html">The Receipts</a>
+
+    <a href="../archive.html">The Archive</a>
+
+  </nav>
+
+  <section class="story-header">
+
+    <div class="eyebrow">
+      Encounter No. 011
+    </div>
+
+    <h1>
+      The Chaminade Boy, Part II
+    </h1>
+
+    <div class="subtitle">
+      A very late arrival and an unfortunate parting gift.
+    </div>
+
+    <div class="meta">
+      December 2026 · New York
+    </div>
+
+  </section>
+
+  <main class="story">
+
+    <section class="section">
+
+      <div class="section-label">
+        The Christmas Arrangement
+      </div>
+
+      <p>
+        The Chaminade Boy and I had been struggling
+        to find a night that worked for both of us.
+      </p>
+
+      <p>
+        He had texted me on Friday to hang out,
+        but I couldn't, so I took the initiative
+        on Saturday and locked him in for later
+        that night.
+      </p>
+
+      <p>
+        I had two Christmas parties in Brooklyn.
+      </p>
+
+      <p>
+        Joy.
+      </p>
+
+      <p>
+        I'll spare you the details of those festivities,
+        but I knew exactly how I wanted my night to end.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Delayed Arrival
+      </div>
+
+      <p>
+        On my way back from Brooklyn, I texted him
+        that I'd be home around midnight.
+      </p>
+
+      <p>
+        Perfect, he said.
+      </p>
+
+      <p>
+        I got home, got into my pajamas, and then
+        received a text explaining that his friend
+        had lost her purse and phone and he was
+        helping her.
+      </p>
+
+      <p>
+        Fortunately, that situation was short-lived,
+        and he told me he was on his way.
+      </p>
+
+      <p>
+        He arrived at 2 AM.
+      </p>
+
+      <div class="highlight">
+        Bro.
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Endurance Test
+      </div>
+
+      <p>
+        He came over, and we had sex.
+      </p>
+
+      <p>
+        Yum.
+      </p>
+
+      <p>
+        It was good. So good, apparently, that
+        this man wanted to go again. And again.
+        And again.
+      </p>
+
+      <p>
+        Mind you, he had already finished.
+      </p>
+
+      <p>
+        And considering this man's preferred position
+        involves me being on top, I was practically
+        doing a full-body workout at an ungodly hour.
+      </p>
+
+      <p>
+        We'd stop, he'd start touching me again,
+        and suddenly we were back in business.
+      </p>
+
+      <p>
+        This went on until approximately 4 AM.
+      </p>
+
+      <p>
+        This bitch was TIRED.
+      </p>
+
+      <div class="highlight">
+        I am not an athlete. I work in marketing.
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Towel Incident
+      </div>
+
+      <p>
+        At this point, I decided to switch things up
+        and put my other talents to use.
+      </p>
+
+      <p>
+        He certainly wasn't complaining.
+      </p>
+
+      <p>
+        Afterward, I handed him a towel, which somehow
+        prompted him to ask if he could wipe himself up.
+      </p>
+
+      <p>
+        Um, yeah? That's what the towel is for?
+      </p>
+
+      <p>
+        What exactly were you expecting me to do,
+        lick it up?
+      </p>
+
+      <p>
+        His explanation was that I was apparently
+        going a little crazy.
+      </p>
+
+      <div class="highlight">
+        Babe. What.
+      </div>
+
+      <p>
+        Men really do have some interesting expectations.
+      </p>
+
+      <p>
+        Anyway, I was officially clocking out.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Subtitles
+      </div>
+
+      <p>
+        At his request, I put on Four Christmases.
+      </p>
+
+      <p>
+        He then proceeded to complain about
+        my use of subtitles.
+      </p>
+
+      <div class="highlight">
+        Babe, you don't live here. Shut the fuck up.
+      </div>
+
+      <p>
+        He turned them off and promptly went to sleep.
+      </p>
+
+      <p>
+        Thanks.
+      </p>
+
+      <p>
+        Glad we had that discussion.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Morning Shift
+      </div>
+
+      <p>
+        We woke up at 7 AM, and, of fucking course,
+        he wanted to have sex again.
+      </p>
+
+      <p>
+        Does this man have an off switch?
+      </p>
+
+      <p>
+        Apparently not.
+      </p>
+
+      <p>
+        Eventually, we went back to sleep,
+        and he got up around 9 AM, gave me a little
+        goodbye kiss, and went on his way.
+      </p>
+
+      <p>
+        Despite the questionable arrival time,
+        the unexpected cardio, and the unauthorized
+        adjustment of my television settings,
+        I had a lovely time.
+      </p>
+
+      <p>
+        I think I'll be seeing him again.
+      </p>
+
+      <div class="highlight">
+        My new booty call.
+      </div>
+
+    </section>
+
+  </main>
+
+  <section class="verdict">
+
+    <div class="verdict-label">
+      The Verdict
+    </div>
+
+    <div class="rating">
+      9<span>/10</span>
+    </div>
+
+    <div class="verdict-details">
+
+      <div>
+
+        <span class="detail-label">
+          Location
+        </span>
+
+        <span class="detail-answer">
+          New York
+        </span>
+
+      </div>
+
+      <div>
+
+        <span class="detail-label">
+          Initial Impression
+        </span>
+
+        <span class="detail-answer">
+          Would bang again.
+        </span>
+
+      </div>
+
+      <div>
+
+        <span class="detail-label">
+          Status
+        </span>
+
+        <span class="detail-answer">
+          Ongoing.
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="postscript">
+
+    <div class="postscript-inner">
+
+      <div class="postscript-label">
+        Postscript · Encounter 011
+      </div>
+
+      <h2>
+        An Unfortunate Update
+      </h2>
+
+      <div class="postscript-date">
+        Two days later.
+      </div>
+
+      <p>
+        My throat is fucking killing me.
+      </p>
+
+      <p>
+        Naturally, I consulted my medical professional
+        of choice, ChatGPT, which sent me into a spiral
+        over the possibility of having acquired an STI
+        in my throat.
+      </p>
+
+      <p>
+        Considering Saturday night's extracurricular
+        activities, you can imagine my concern.
+      </p>
+
+      <div class="highlight">
+        Wonderful. Merry fucking Christmas.
+      </div>
+
+      <p>
+        Turns out, I have strep.
+      </p>
+
+      <p>
+        My prime suspect? The Chaminade Boy.
+      </p>
+
+      <p>
+        Apparently, the mustache comes with
+        occupational hazards.
+      </p>
+
+      <p>
+        All that effort for a prescription.
+      </p>
+
+      <p>
+        I'm upset. This sucks.
+      </p>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <h2>
+      Just Between Us.
+    </h2>
+
+    <p>
+      New York · Dating · Life · Other Developments
+    </p>
+
+  </footer>
+
+</body>
+</html>
