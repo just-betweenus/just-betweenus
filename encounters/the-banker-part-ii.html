@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Banker, Part II · Just Between Us</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+    :root {
+      --cream: #f6f0e7;
+      --ivory: #fbf8f3;
+      --wine: #591c2a;
+      --brown: #332822;
+      --brown-light: #75665d;
+      --gold: #b4965a;
+      --line: #d9cec0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* TOP BAR */
+
+    .top-bar {
+      background: var(--wine);
+      color: var(--cream);
+      text-align: center;
+      padding: 9px;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    /* HEADER */
+
+    header {
+      text-align: center;
+      padding: 45px 30px 32px;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .location {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      color: var(--brown-light);
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 9vw, 100px);
+      font-weight: 500;
+      letter-spacing: -3px;
+      line-height: .85;
+      color: var(--wine);
+    }
+
+    .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      margin-top: 20px;
+      color: var(--brown-light);
+    }
+
+    /* NAVIGATION */
+
+    nav {
+      background: var(--ivory);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 34px;
+      padding: 17px 20px;
+    }
+
+    nav a {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      position: relative;
+      transition: color .2s ease;
+    }
+
+    nav a:hover {
+      color: var(--wine);
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 1px;
+      bottom: -6px;
+      left: 0;
+      background: var(--wine);
+      transition: width .2s ease;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* STORY HEADER */
+
+    .story-header {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 75px 30px 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .story-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(60px, 9vw, 110px);
+      font-weight: 500;
+      line-height: .85;
+      letter-spacing: -4px;
+      color: var(--wine);
+    }
+
+    .subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px;
+      font-style: italic;
+      color: var(--brown-light);
+      margin-top: 25px;
+    }
+
+    .meta {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--brown-light);
+      margin-top: 22px;
+    }
+
+    /* STORY */
+
+    .story {
+      max-width: 750px;
+      margin: 0 auto;
+      padding: 20px 30px 65px;
+    }
+
+    .section {
+      margin-bottom: 45px;
+    }
+
+    .section-label {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 500;
+      color: var(--wine);
+      margin-bottom: 18px;
+    }
+
+    .section p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      line-height: 1.48;
+      margin-bottom: 16px;
+    }
+
+    .highlight {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-style: italic;
+      color: var(--wine);
+      border-left: 1px solid var(--gold);
+      padding: 8px 0 8px 22px;
+      margin: 25px 0;
+      line-height: 1.35;
+    }
+
+    /* VERDICT */
+
+    .verdict {
+      background: var(--wine);
+      color: var(--cream);
+      text-align: center;
+      padding: 65px 30px;
+    }
+
+    .verdict-label {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #d9bda0;
+      margin-bottom: 22px;
+    }
+
+    .rating {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 100px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .rating span {
+      font-size: 40px;
+    }
+
+    .verdict-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      font-style: italic;
+      line-height: 1.3;
+      max-width: 600px;
+      margin: 20px auto 35px;
+    }
+
+    .verdict-details {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 65px;
+      margin-top: 35px;
+    }
+
+    .detail-label {
+      display: block;
+      font-size: 8px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #d9bda0;
+      margin-bottom: 8px;
+    }
+
+    .detail-answer {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 55px 20px;
+    }
+
+    footer h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 45px;
+      font-weight: 500;
+      color: #eadbc8;
+    }
+
+    footer p {
+      margin-top: 12px;
+      font-size: 8px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #bdaea1;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 750px) {
+
+      nav {
+        gap: 17px;
+      }
+
+      .story-header {
+        padding-top: 60px;
+      }
+
+      .story-header h1 {
+        letter-spacing: -2px;
+      }
+
+      .section {
+        margin-bottom: 38px;
+      }
+
+      .section h2 {
+        font-size: 32px;
+      }
+
+      .section p {
+        font-size: 18px;
+        line-height: 1.45;
+      }
+
+      .highlight {
+        font-size: 22px;
+      }
+
+      .rating {
+        font-size: 85px;
+      }
+
+      .verdict-details {
+        gap: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-bar">
+    Private Record · New York · Est. 2026
+  </div>
+
+  <header>
+
+    <div class="location">
+      Manhattan · The Encounters
+    </div>
+
+    <div class="logo">
+      Just Between Us
+    </div>
+
+    <div class="tagline">
+      You didn't hear it from me.
+    </div>
+
+  </header>
+
+  <nav>
+
+    <a href="../index.html">Home</a>
+
+    <a href="../encounters.html">The Encounters</a>
+
+    <a href="../after-hours.html">After Hours</a>
+
+    <a href="../debrief.html">The Debrief</a>
+
+    <a href="../new-york.html">New York</a>
+
+    <a href="../receipts.html">The Receipts</a>
+
+    <a href="../archive.html">The Archive</a>
+
+  </nav>
+
+  <section class="story-header">
+
+    <div class="eyebrow">
+      Encounter No. 009
+    </div>
+
+    <h1>
+      The Banker, Part II
+    </h1>
+
+    <div class="subtitle">
+      I should've just eaten my Taco Bell
+      and gone to bed.
+    </div>
+
+    <div class="meta">
+      November 2026 · New York
+    </div>
+
+  </section>
+
+  <main class="story">
+
+    <section class="section">
+
+      <div class="section-label">
+        The Poor Decision
+      </div>
+
+      <p>
+        I was out with the girls and had texted
+        the Chaminade Boy in hopes of seeing him.
+      </p>
+
+      <p>
+        Unfortunately, he was out of town.
+      </p>
+
+      <p>
+        Which led me to my next decision,
+        one I deeply regret.
+      </p>
+
+      <p>
+        I texted the Banker.
+      </p>
+
+      <div class="highlight">
+        Why. Why. Why.
+      </div>
+
+      <p>
+        Drunk me needs a flip phone with
+        absolutely nobody's number in it.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Taco Bell
+      </div>
+
+      <p>
+        Two martinis at the pregame, one martini
+        before dinner, two bottles of wine at dinner,
+        and two gin and tonics afterward.
+      </p>
+
+      <p>
+        I was on my ass.
+      </p>
+
+      <p>
+        I decided to call it a night and got off
+        the subway directly in front of Taco Bell.
+      </p>
+
+      <div class="highlight">
+        Heaven is real.
+      </div>
+
+      <p>
+        I got my food, walked home, put on my pajamas,
+        and was perfectly content with my life.
+      </p>
+
+      <p>
+        And then my phone rang.
+      </p>
+
+      <p>
+        The Banker.
+      </p>
+
+      <p>
+        He asked what I was doing, to which I very
+        happily responded that I was eating Taco Bell
+        in my pajamas.
+      </p>
+
+      <p>
+        He asked if I wanted to come over.
+      </p>
+
+      <p>
+        Nope. Not particularly.
+      </p>
+
+      <p>
+        He then asked if he could come to mine.
+      </p>
+
+      <p>
+        I agreed, under one very clear condition.
+      </p>
+
+      <div class="highlight">
+        It's PG up here. No sex.
+      </div>
+
+      <p>
+        Not only did I not want to sleep with him,
+        but I had also just eaten Taco Bell.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Unwanted Guest
+      </div>
+
+      <p>
+        He arrived.
+      </p>
+
+      <p>
+        Ugh. I don't even want to recount this.
+      </p>
+
+      <p>
+        I had Love Is Blind on, and he proceeded
+        to tell me that he doesn't really watch
+        television or movies.
+      </p>
+
+      <div class="highlight">
+        Okay, loser. Shut up. My show is on.
+      </div>
+
+      <p>
+        And then he started kissing me.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Kiss of Death
+      </div>
+
+      <p>
+        Oh. My. God.
+      </p>
+
+      <p>
+        We were kissing like we were twelve years old.
+        Literally mouth to mouth.
+      </p>
+
+      <p>
+        In an attempt to be somewhat nice,
+        I told him he kissed very politely.
+      </p>
+
+      <p>
+        He informed me that he doesn't kiss with tongue.
+      </p>
+
+      <div class="highlight">
+        I'm sorry, what?
+      </div>
+
+      <p>
+        I asked him how he makes out, then.
+      </p>
+
+      <p>
+        He insisted that he does.
+      </p>
+
+      <p>
+        Sir, no you don't.
+      </p>
+
+      <p>
+        He offered to try for me, but at this point,
+        I had absolutely no interest in being part
+        of his educational journey.
+      </p>
+
+      <p>
+        I turned over into my usual sleeping position,
+        only for him to try kissing me again.
+      </p>
+
+      <div class="highlight">
+        I'm not kissing you. You don't even make out.
+      </div>
+
+      <p>
+        And with that, I was done.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Longest Night
+      </div>
+
+      <p>
+        I turned over and attempted to go to sleep.
+      </p>
+
+      <p>
+        He snored.
+      </p>
+
+      <p>
+        Of course he did.
+      </p>
+
+      <p>
+        I barely slept, and at around 7 AM,
+        he told me he was going to the bathroom.
+      </p>
+
+      <p>
+        The next time I opened my eyes, he was gone.
+      </p>
+
+      <div class="highlight">
+        THANK GOD.
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-label">
+        The Final Statement
+      </div>
+
+      <p>
+        We haven't communicated since.
+      </p>
+
+      <p>
+        Good.
+      </p>
+
+      <p>
+        I hope I scared him off.
+      </p>
+
+      <p>
+        Perhaps I'm mean, but quite frankly,
+        I don't care.
+      </p>
+
+      <div class="highlight">
+        I should've just spent the night with
+        my Crunchwrap and Love Is Blind.
+      </div>
+
+    </section>
+
+  </main>
+
+  <section class="verdict">
+
+    <div class="verdict-label">
+      The Verdict
+    </div>
+
+    <div class="rating">
+      0<span>/10</span>
+    </div>
+
+    <div class="verdict-details">
+
+      <div>
+
+        <span class="detail-label">
+          Location
+        </span>
+
+        <span class="detail-answer">
+          New York
+        </span>
+
+      </div>
+
+      <div>
+
+        <span class="detail-label">
+          Initial Impression
+        </span>
+
+        <span class="detail-answer">
+          DON'T COME BACK.
+        </span>
+
+      </div>
+
+      <div>
+
+        <span class="detail-label">
+          Status
+        </span>
+
+        <span class="detail-answer">
+          Never to be continued.
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <h2>
+      Just Between Us.
+    </h2>
+
+    <p>
+      New York · Dating · Life · Other Developments
+    </p>
+
+  </footer>
+
+</body>
+</html>
