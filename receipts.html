@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +8,7 @@
   <title>The Receipts · Just Between Us</title>
 
   <style>
-    @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap");
+    @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&display=swap");
 
     :root {
       --cream: #f6f0e7;
@@ -99,6 +100,11 @@
       color: var(--wine);
     }
 
+    nav a.active {
+      color: var(--wine);
+      font-weight: 500;
+    }
+
     .intro {
       max-width: 850px;
       margin: 0 auto;
@@ -111,7 +117,7 @@
       font-size: 9px;
       letter-spacing: 4px;
       text-transform: uppercase;
-      margin-bottom: 18px;
+      margin-bottom: 22px;
     }
 
     .intro h1 {
@@ -119,136 +125,167 @@
       color: var(--wine);
       font-size: clamp(58px, 9vw, 100px);
       font-weight: 500;
-      line-height: .8;
+      line-height: .85;
       letter-spacing: -3px;
     }
 
-    .intro p {
-      max-width: 620px;
-      margin: 28px auto 0;
+    .intro .subtitle {
       font-family: "Cormorant Garamond", serif;
-      font-size: 21px;
-      line-height: 1.4;
+      font-size: 25px;
+      font-style: italic;
       color: var(--brown-light);
+      margin-top: 24px;
     }
 
-    .feature {
-      max-width: 1000px;
-      margin: 0 auto 80px;
-      padding: 0 30px;
-    }
-
-    .feature-card {
-      background: var(--ivory);
-      border: 1px solid var(--line);
-      padding: 65px;
-      position: relative;
+    .star {
+      color: var(--gold);
+      font-size: 19px;
       text-align: center;
     }
 
-    .feature-card::before {
-      content: "THE CURRENT POSITION";
-      position: absolute;
-      top: 20px;
-      right: 25px;
-      font-size: 8px;
-      letter-spacing: 2px;
-      color: var(--gold);
+    .intro .star {
+      margin: 20px 0;
     }
 
-    .category {
-      font-size: 9px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 18px;
-    }
-
-    .feature-card h2 {
-      font-family: "Cormorant Garamond", serif;
-      color: var(--wine);
-      font-size: 58px;
-      line-height: .9;
-      font-weight: 500;
-      max-width: 750px;
-      margin: 0 auto 25px;
-    }
-
-    .feature-card p {
+    .intro .description {
+      max-width: 550px;
+      margin: 0 auto;
       font-family: "Cormorant Garamond", serif;
       font-size: 21px;
       line-height: 1.45;
       color: var(--brown-light);
-      max-width: 700px;
-      margin: 0 auto;
     }
 
-    .posts {
-      max-width: 1000px;
+    .receipts {
+      max-width: 1050px;
       margin: 0 auto;
-      padding: 0 30px 100px;
+      padding: 0 30px;
     }
 
-    .section-title {
-      border-top: 1px solid var(--line);
-      padding-top: 20px;
-      margin-bottom: 20px;
+    .section-heading {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-    }
-
-    .section-title h2 {
-      font-family: "Cormorant Garamond", serif;
-      color: var(--wine);
-      font-size: 42px;
-      font-weight: 500;
-    }
-
-    .section-title span {
-      font-size: 8px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--brown-light);
-    }
-
-    .post {
+      gap: 15px;
       border-top: 1px solid var(--line);
-      padding: 38px 0;
-      display: grid;
-      grid-template-columns: 90px 1fr;
-      gap: 30px;
+      padding-top: 20px;
+      margin-bottom: 25px;
     }
 
-    .post-number {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 25px;
-      color: var(--gold);
-    }
-
-    .post h3 {
+    .section-heading h2 {
       font-family: "Cormorant Garamond", serif;
       color: var(--wine);
       font-size: 38px;
-      line-height: .95;
       font-weight: 500;
-      margin-bottom: 13px;
     }
 
-    .post p {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 18px;
-      line-height: 1.4;
-      color: var(--brown-light);
-      max-width: 680px;
-      margin-bottom: 20px;
-    }
-
-    .date {
+    .section-heading span {
       font-size: 8px;
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--brown-light);
+      text-align: right;
+    }
+
+    .exhibit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .exhibit {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      padding: 30px 38px 40px;
+      display: flex;
+      flex-direction: column;
+      min-height: 300px;
+    }
+
+    .exhibit:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+
+    .exhibit-number {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 30px;
+    }
+
+    .quote {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(29px, 3.2vw, 39px);
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1.12;
+      color: var(--wine);
+      text-align: center;
+      max-width: 720px;
+      margin: auto auto 20px;
+    }
+
+    .suspect {
+      text-align: center;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--brown-light);
+      margin-bottom: 25px;
+    }
+
+    .suspect a {
+      border-bottom: 1px solid transparent;
+      padding-bottom: 3px;
+      transition: color .2s, border-color .2s;
+    }
+
+    .suspect a:hover {
+      color: var(--wine);
+      border-color: var(--gold);
+    }
+
+    .exhibit-divider {
+      width: 45px;
+      height: 1px;
+      background: var(--line);
+      margin: 0 auto 22px;
+    }
+
+    .commentary {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 20px;
+      line-height: 1.35;
+      font-style: italic;
+      text-align: center;
+      color: var(--brown-light);
+      max-width: 550px;
+      margin: 0 auto;
+    }
+
+    .closing {
+      max-width: 990px;
+      margin: 55px auto 0;
+      padding: 40px 30px 80px;
+      text-align: center;
+      border-top: 1px solid var(--line);
+    }
+
+    .case-status {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--brown-light);
+      margin-bottom: 24px;
+    }
+
+    .closing-line {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-style: italic;
+      color: var(--wine);
+      margin-bottom: 18px;
     }
 
     footer {
@@ -279,21 +316,43 @@
         gap: 17px;
       }
 
-      .feature-card {
-        padding: 45px 30px;
+      .intro {
+        padding: 60px 25px 40px;
       }
 
-      .feature-card h2 {
-        font-size: 45px;
+      .intro .subtitle {
+        font-size: 23px;
       }
 
-      .post {
+      .receipts {
+        padding: 0 20px;
+      }
+
+      .section-heading h2 {
+        font-size: 32px;
+      }
+
+      .exhibit-grid {
         grid-template-columns: 1fr;
-        gap: 12px;
+        gap: 18px;
       }
 
-      .post h3 {
-        font-size: 34px;
+      .exhibit {
+        padding: 26px 25px 35px;
+        min-height: 260px;
+      }
+
+      .exhibit:last-child:nth-child(odd) {
+        grid-column: auto;
+      }
+
+      .quote {
+        font-size: 32px;
+      }
+
+      .closing {
+        margin: 40px 20px 0;
+        padding: 35px 15px 60px;
       }
     }
   </style>
@@ -323,186 +382,208 @@
 
   <nav>
 
-    <a href="index.html">
-      Home
-    </a>
+    <a href="index.html">Home</a>
 
-    <a href="encounters.html">
-      The Encounters
-    </a>
+    <a href="encounters.html">The Encounters</a>
 
-    <a href="after-hours.html">
-      After Hours
-    </a>
+    <a href="after-hours.html">After Hours</a>
 
-    <a href="debrief.html">
-      The Debrief
-    </a>
+    <a href="debrief.html">The Debrief</a>
 
-    <a href="new-york.html">
-      New York
-    </a>
+    <a href="new-york.html">New York</a>
 
-    <a href="receipts.html">
+    <a href="receipts.html" class="active" aria-current="page">
       The Receipts
     </a>
 
-    <a href="archive.html">
-      The Archive
-    </a>
+    <a href="archive.html">The Archive</a>
 
   </nav>
 
-  <section class="intro">
+  <main>
 
-    <div class="eyebrow">
-      Evidence
-    </div>
+    <section class="intro">
 
-    <h1>
-      The Receipts
-    </h1>
-
-    <p>
-      Screenshots, messages, photographs and other
-      highly compelling evidence. Coming soon.
-    </p>
-
-  </section>
-
-  <section class="feature">
-
-    <article class="feature-card">
-
-      <div class="category">
-        The Receipts · Coming Soon
+      <div class="eyebrow">
+        Private Record · Verbatim
       </div>
 
-      <h2>
-        The Evidence Is Coming
-      </h2>
+      <h1>
+        The Receipts
+      </h1>
 
-      <p>
-        The screenshots are being collected, the messages
-        are being reviewed, and the evidence is currently
-        under investigation.
+      <p class="subtitle">
+        Unfortunately, I couldn't make this up.
       </p>
 
-    </article>
-
-  </section>
-
-  <section class="posts">
-
-    <div class="section-title">
-
-      <h2>
-        Coming Soon
-      </h2>
-
-      <span>
-        Evidence pending
-      </span>
-
-    </div>
-
-    <article class="post">
-
-      <div class="post-number">
-        001
+      <div class="star">
+        ✦
       </div>
 
-      <div>
+      <p class="description">
+        Every man leaves an impression.
+        Some just happen to leave a better quote.
+      </p>
 
-        <h3>
-          Coming Soon
-        </h3>
+    </section>
 
-        <p>
-          This receipt has not yet been filed.
-        </p>
+    <section class="receipts">
 
-        <div class="date">
-          Coming soon
-        </div>
+      <div class="section-heading">
+
+        <h2>
+          The Evidence
+        </h2>
+
+        <span>
+          Presented without judgment. Almost.
+        </span>
 
       </div>
 
-    </article>
+      <div class="exhibit-grid">
 
-    <article class="post">
+        <!-- EXHIBIT 001 -->
 
-      <div class="post-number">
-        002
+        <article class="exhibit">
+
+          <div class="exhibit-number">
+            Exhibit 001
+          </div>
+
+          <blockquote class="quote">
+            “You're a fun fuck.”
+          </blockquote>
+
+          <div class="suspect">
+            — <a href="encounters.html">The Birthday Boy</a>
+          </div>
+
+          <div class="exhibit-divider"></div>
+
+          <p class="commentary">
+            I'll be adding that to my LinkedIn endorsements.
+          </p>
+
+        </article>
+
+        <!-- EXHIBIT 002 -->
+
+        <article class="exhibit">
+
+          <div class="exhibit-number">
+            Exhibit 002
+          </div>
+
+          <blockquote class="quote">
+            “Maybe you'd lick it up, you were going crazy.”
+          </blockquote>
+
+          <div class="suspect">
+            — <a href="encounters.html">Chaminade Boy</a>
+          </div>
+
+          <div class="exhibit-divider"></div>
+
+          <p class="commentary">
+            The audacity deserves its own exhibit.
+          </p>
+
+        </article>
+
+        <!-- EXHIBIT 003 -->
+
+        <article class="exhibit">
+
+          <div class="exhibit-number">
+            Exhibit 003
+          </div>
+
+          <blockquote class="quote">
+            “It's hard being a man because you need to be responsible for things.”
+          </blockquote>
+
+          <div class="suspect">
+            — <a href="encounters.html">Southern Belle</a>
+          </div>
+
+          <div class="exhibit-divider"></div>
+
+          <p class="commentary">
+            As opposed to us women, famously exempt from responsibility.
+          </p>
+
+        </article>
+
+        <!-- EXHIBIT 004 -->
+
+        <article class="exhibit">
+
+          <div class="exhibit-number">
+            Exhibit 004
+          </div>
+
+          <blockquote class="quote">
+            “I don't like someone's tongue in my mouth.”
+          </blockquote>
+
+          <div class="suspect">
+            — <a href="encounters.html">The Banker</a>
+          </div>
+
+          <div class="exhibit-divider"></div>
+
+          <p class="commentary">
+            Well, there goes Paris.
+          </p>
+
+        </article>
+
+        <!-- EXHIBIT 005 -->
+
+        <article class="exhibit">
+
+          <div class="exhibit-number">
+            Exhibit 005
+          </div>
+
+          <blockquote class="quote">
+            “Can we do it in front of the window so I can see the skyline?”
+          </blockquote>
+
+          <div class="suspect">
+            — <a href="encounters.html">Husband</a>
+          </div>
+
+          <div class="exhibit-divider"></div>
+
+          <p class="commentary">
+            A man who appreciates New York real estate.
+          </p>
+
+        </article>
+
       </div>
 
-      <div>
+    </section>
 
-        <h3>
-          Coming Soon
-        </h3>
+    <section class="closing">
 
-        <p>
-          Evidence is currently being collected.
-        </p>
-
-        <div class="date">
-          Coming soon
-        </div>
-
+      <div class="case-status">
+        <span id="exhibit-count">5</span> Exhibits · Case Remains Open
       </div>
 
-    </article>
+      <p class="closing-line">
+        The evidence speaks for itself.
+      </p>
 
-    <article class="post">
-
-      <div class="post-number">
-        003
+      <div class="star">
+        ✦
       </div>
 
-      <div>
+    </section>
 
-        <h3>
-          Coming Soon
-        </h3>
-
-        <p>
-          There may or may not be screenshots.
-        </p>
-
-        <div class="date">
-          Coming soon
-        </div>
-
-      </div>
-
-    </article>
-
-    <article class="post">
-
-      <div class="post-number">
-        004
-      </div>
-
-      <div>
-
-        <h3>
-          Coming Soon
-        </h3>
-
-        <p>
-          The group chat has been consulted.
-        </p>
-
-        <div class="date">
-          Coming soon
-        </div>
-
-      </div>
-
-    </article>
-
-  </section>
+  </main>
 
   <footer>
 
@@ -515,6 +596,11 @@
     </p>
 
   </footer>
+
+  <script>
+    document.getElementById("exhibit-count").textContent =
+      document.querySelectorAll(".exhibit").length;
+  </script>
 
 </body>
 </html>
