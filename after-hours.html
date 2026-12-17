@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -95,7 +96,8 @@
       text-transform: uppercase;
     }
 
-    nav a:hover {
+    nav a:hover,
+    nav a.active {
       color: var(--wine);
     }
 
@@ -146,7 +148,7 @@
     }
 
     .feature-card::before {
-      content: "COMING SOON";
+      content: "LATEST ENTRY";
       position: absolute;
       top: 20px;
       right: 25px;
@@ -183,12 +185,18 @@
     }
 
     .read {
+      display: inline-block;
       font-size: 9px;
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--wine);
       border-bottom: 1px solid var(--wine);
       padding-bottom: 6px;
+      transition: opacity .2s ease;
+    }
+
+    .read:hover {
+      opacity: .6;
     }
 
     .posts {
@@ -204,6 +212,7 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      gap: 15px;
     }
 
     .section-title h2 {
@@ -257,6 +266,7 @@
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--brown-light);
+      margin-bottom: 18px;
     }
 
     footer {
@@ -288,7 +298,7 @@
       }
 
       .feature-card {
-        padding: 45px 30px;
+        padding: 55px 30px 45px;
       }
 
       .feature-card h2 {
@@ -303,6 +313,10 @@
       .post h3 {
         font-size: 34px;
       }
+
+      .section-title {
+        flex-wrap: wrap;
+      }
     }
   </style>
 </head>
@@ -316,7 +330,7 @@
   <header>
 
     <div class="location">
-      Manhattan · After Dark
+      Manhattan · The Social Diary
     </div>
 
     <div class="logo">
@@ -331,40 +345,40 @@
 
   <nav>
 
-  <a href="index.html">
-    Home
-  </a>
+    <a href="index.html">
+      Home
+    </a>
 
-  <a href="encounters.html">
-    The Encounters
-  </a>
+    <a href="encounters.html">
+      The Encounters
+    </a>
 
-  <a href="after-hours.html">
-    After Hours
-  </a>
+    <a href="after-hours.html" class="active" aria-current="page">
+      After Hours
+    </a>
 
-  <a href="debrief.html">
-    The Debrief
-  </a>
+    <a href="debrief.html">
+      The Debrief
+    </a>
 
-  <a href="new-york.html">
-    New York
-  </a>
+    <a href="new-york.html">
+      New York
+    </a>
 
-  <a href="receipts.html">
-    The Receipts
-  </a>
+    <a href="receipts.html">
+      The Receipts
+    </a>
 
-  <a href="archive.html">
-    The Archive
-  </a>
+    <a href="archive.html">
+      The Archive
+    </a>
 
-</nav>
+  </nav>
 
   <section class="intro">
 
     <div class="eyebrow">
-      Coming Soon
+      The Social Diary
     </div>
 
     <h1>
@@ -372,8 +386,8 @@
     </h1>
 
     <p>
-      The places, nights, drinks and decisions that happen
-      after the sun goes down.
+      The big nights, the little details,
+      and the memories worth keeping.
     </p>
 
   </section>
@@ -383,21 +397,30 @@
     <article class="feature-card">
 
       <div class="category">
-        After Hours · Coming Soon
+        After Hours · The Birthday Edition
       </div>
 
       <h2>
-        Nothing To Report. Yet.
+        <a href="after-hours/25-never-looked-so-good.html">
+          25 Never Looked So Good
+        </a>
       </h2>
 
+      <div class="date">
+        December 5, 2026 · Manhattan
+      </div>
+
       <p>
-        The nightlife files are currently being compiled.
-        Please check back after dark.
+        25 friends, questionable Ubers and a
+        quarter-century worth celebrating.
+        My first birthday as a New York City resident,
+        complete with shuffleboard, birthday shots,
+        dancing and a very glamorous frozen pizza finale.
       </p>
 
-      <span class="read">
-        Coming Soon
-      </span>
+      <a class="read" href="after-hours/25-never-looked-so-good.html">
+        Read the Story &rarr;
+      </a>
 
     </article>
 
@@ -408,11 +431,11 @@
     <div class="section-title">
 
       <h2>
-        Coming Soon
+        Previous Entries
       </h2>
 
       <span>
-        More developments pending
+        For the record
       </span>
 
     </div>
@@ -425,89 +448,30 @@
 
       <div>
 
-        <h3>
-          Coming Soon
-        </h3>
-
-        <p>
-          More after-hours developments coming soon.
-        </p>
-
-        <div class="date">
-          Coming Soon
+        <div class="category">
+          The Halloween Edition
         </div>
 
-      </div>
-
-    </article>
-
-    <article class="post">
-
-      <div class="post-number">
-        002
-      </div>
-
-      <div>
-
         <h3>
-          Coming Soon
+          <a href="after-hours/all-treats-no-tricks.html">
+            All Treats, No Tricks
+          </a>
         </h3>
 
-        <p>
-          More after-hours developments coming soon.
-        </p>
-
         <div class="date">
-          Coming Soon
+          October 31, 2026 · Manhattan
         </div>
 
-      </div>
-
-    </article>
-
-    <article class="post">
-
-      <div class="post-number">
-        003
-      </div>
-
-      <div>
-
-        <h3>
-          Coming Soon
-        </h3>
-
         <p>
-          More after-hours developments coming soon.
+          16 friends, the British royal family,
+          $500 in cash and a surprisingly reasonable bedtime.
+          A Halloween spent bar crawling through Manhattan,
+          with a few unexpected developments along the way.
         </p>
 
-        <div class="date">
-          Coming Soon
-        </div>
-
-      </div>
-
-    </article>
-
-    <article class="post">
-
-      <div class="post-number">
-        004
-      </div>
-
-      <div>
-
-        <h3>
-          Coming Soon
-        </h3>
-
-        <p>
-          More after-hours developments coming soon.
-        </p>
-
-        <div class="date">
-          Coming Soon
-        </div>
+        <a class="read" href="after-hours/all-treats-no-tricks.html">
+          Read the Story &rarr;
+        </a>
 
       </div>
 
