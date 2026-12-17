@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do I Want a Relationship or Just Romance? | Just Between Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f6f0e7;
+  --ivory: #fbf8f3;
+  --wine: #591c2a;
+  --brown: #332822;
+  --muted: #75665d;
+  --gold: #b4965a;
+  --border: #d9cec0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.top-bar {
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  padding: 11px 15px;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+header {
+  text-align: center;
+  padding: 35px 20px 25px;
+  background: var(--ivory);
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 58px;
+  font-weight: 600;
+  color: var(--wine);
+  line-height: 1;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--ivory);
+}
+
+nav a {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--wine);
+}
+
+nav a.active {
+  border-bottom: 1px solid var(--wine);
+}
+
+main {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 30px 70px;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--wine);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+}
+
+.story-header {
+  text-align: center;
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 35px;
+}
+
+.story-number {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--wine);
+  margin: 0 0 20px;
+}
+
+.story-category {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.story-content {
+  max-width: 690px;
+  margin: 0 auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+.story-content p {
+  margin: 0 0 24px;
+}
+
+.pull-quote {
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  padding: 25px 15px;
+  margin: 35px 0;
+  text-align: center;
+  font-size: 32px;
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--wine);
+}
+
+.ornament {
+  text-align: center;
+  color: var(--gold);
+  font-size: 20px;
+  margin: 35px 0;
+}
+
+.signature {
+  color: var(--wine);
+  font-style: italic;
+  font-size: 25px;
+  margin-top: 35px;
+}
+
+.bottom-link {
+  text-align: center;
+  margin-top: 45px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.bottom-link a {
+  color: var(--wine);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+footer {
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 44px;
+  }
+
+  nav {
+    gap: 14px;
+    padding: 15px;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  main {
+    padding: 35px 22px 50px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .story-content {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+
+  .pull-quote {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+  Private Record · New York · Est. 2026
+</div>
+
+<header>
+  <a href="../index.html" class="logo">Just Between Us</a>
+  <div class="tagline">You didnt hear it from me.</div>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="../encounters.html">The Encounters</a>
+  <a href="../after-hours.html">After Hours</a>
+  <a href="../debrief.html" class="active">The Debrief</a>
+  <a href="../new-york.html">New York</a>
+  <a href="../receipts.html">The Receipts</a>
+  <a href="../archive.html">The Archive</a>
+</nav>
+
+<main>
+
+<a href="../debrief.html" class="back-link">
+  &larr; Back to The Debrief
+</a>
+
+<div class="story-header">
+  <div class="story-number">The Debrief · 003</div>
+
+  <h1>Do I Want a Relationship or Just Romance?</h1>
+
+  <div class="story-category">
+    Dating · Relationships · Self-Reflection
+  </div>
+</div>
+
+<article class="story-content">
+
+<p>I have a terrible habit of wanting a boyfriend at very specific times.</p>
+
+<p>When I'm with my friends who are in happy relationships (emphasis on happy). When I find something cute to do in the city. When I want to try a new recipe or bake something unnecessarily complicated. And, of course, when I'm three martinis deep and suddenly in desperate need of male attention.</p>
+
+<p>But the second one of my friends starts fighting with her boyfriend? Suddenly, being single is the greatest thing that's ever happened to me.</p>
+
+<p>I love doing whatever I want, whenever I want. I love not having to consider someone else's feelings every time I make a plan. I love not having to fall into a routine with someone. Selfish? Probably. But at least I'm aware of it.</p>
+
+<p>And yet, here I am, 25 years old, wondering if it's time to retire from my little single-girl activities.</p>
+
+<p>As entertaining as The Encounters may be, I don't particularly want to go on dates with all of New York, nor do I intend to sleep with the entire male population of Manhattan. At some point, I'd quite like to have someone I can obnoxiously refer to as <em>my man, my man, my man.</em></p>
+
+<p>But how do you actually choose him?</p>
+
+<p>Dating in New York feels like an endless game of what if. What if I really like the guy I'm seeing on Thursday, but I like the guy I'm seeing on Saturday even more? What if I commit to someone and realize I could have found someone better? Realistically, there probably isn't some perfect man waiting around the corner, but the possibility alone is enough to drive me insane.</p>
+
+<div class="pull-quote">
+  I'm becoming increasingly interested in settling down, but absolutely terrified of settling.
+</div>
+
+<p>And then there's the other problem: me.</p>
+
+<p>I've been guilty of making everything about a man before, and I'm not particularly interested in becoming that version of myself again. Since moving to New York, I've made a conscious effort to say yes to as many plans as possible. I want to go out, try new things, meet new people and collect ridiculous stories. I've built a life that I genuinely enjoy, and the thought of losing any part of that for a relationship makes me hesitant.</p>
+
+<p>I don't want to be the girl who gets a boyfriend and suddenly requires a formal invitation and three weeks' notice to see her friends. (let's be real I already need a three weeks notice without a man)</p>
+
+<p>In my ideal relationship, our lives would naturally mold together. My friends would hang out with his friends. We'd do fun things together and equally fun things without each other. We'd find random cooking classes, sign up for weird activities we stumbled across, and hopefully become that couple everyone wants around because we're constantly giggling.</p>
+
+<p>I don't need every day to be some grand romantic production. I just want to be with someone who makes life fun.</p>
+
+<p>And before anyone asks, yes, I am willing to be someone's girlfriend. I just have rather high standards for who gets to be my boyfriend.</p>
+
+<p>I'll admit those standards have probably limited me at times. I've become more open-minded since moving here, and despite what some of my dating stories might suggest, I really do give men chances. I'm actively trying to make room for someone else in my life.</p>
+
+<p>I'm just not necessarily looking to fill the position of boyfriend. I'm open to someone making a particularly compelling case for himself.</p>
+
+<p>Maybe that's a contradiction in itself. I want a relationship, but I'm not actively looking for one. I want companionship, but I love my independence. I want to stop dating around, but I'm scared of choosing the wrong person. I want someone to become a significant part of my life without becoming my entire life.</p>
+
+<p>And while I'd love to pretend I'm completely unbothered by the possibility of remaining single, I think I'd be a little disappointed if I were still having this exact conversation with myself at 27.</p>
+
+<p>I do want to build a life with someone. I think I'm finally at a point where I'm ready to start considering that.</p>
+
+<div class="ornament">&#10022;</div>
+
+<p>So, do I want a relationship or just romance?</p>
+
+<p>I think I want both. I want the romance without an expiration date, the companionship without the codependency, and the commitment without the loss of independence.</p>
+
+<p>Perhaps I'm asking for a lot. But if I'm going to give up the luxury of doing whatever the hell I want, whenever the hell I want, I'd like it to be for someone who makes me genuinely excited to do things a little differently.</p>
+
+<p>Until then, I have plans.</p>
+
+<p class="signature"><em>But that's just between us.</em></p>
+
+</article>
+
+<div class="bottom-link">
+  <a href="../debrief.html">
+    &larr; Return to The Debrief
+  </a>
+</div>
+
+</main>
+
+<footer>
+  Just Between Us · New York · Est. 2026
+</footer>
+
+</body>
+</html>
